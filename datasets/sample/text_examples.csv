@@ -1,0 +1,11 @@
+id,text,label,source
+1,Travel insurance helps protect solo travelers from unexpected trip costs.,travel,sample
+2,Embedding search can retrieve relevant passages from a small knowledge base.,ai,sample
+3,A content calendar helps publishers plan newsletters and articles.,publishing,sample
+4,Quantization can reduce memory usage for inference workloads.,ai,sample
+5,Clear folder standards improve case management and operational handoffs.,operations,sample
+6,A packing checklist reduces forgotten items before a long trip.,travel,sample
+7,Evaluation datasets make model comparison more repeatable.,ai,sample
+8,Newsletter subject lines should be tested against audience expectations.,publishing,sample
+9,Reusable templates help teams write consistent responses.,operations,sample
+10,RAG systems combine retrieval with generation to ground answers.,ai,sample

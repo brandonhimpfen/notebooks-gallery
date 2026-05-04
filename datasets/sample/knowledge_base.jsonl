@@ -1,0 +1,4 @@
+{"id": "kb-001", "title": "Retrieval Augmented Generation", "text": "RAG retrieves relevant context before producing an answer, which can reduce unsupported claims."}
+{"id": "kb-002", "title": "Structured Outputs", "text": "Structured outputs make AI systems easier to validate, test, and integrate into applications."}
+{"id": "kb-003", "title": "Evaluation Workflows", "text": "Evaluation workflows compare model or prompt behavior against expected outputs and acceptance checks."}
+{"id": "kb-004", "title": "Notebook Standards", "text": "Useful notebooks should explain the goal, show reproducible code, and state limitations clearly."}
